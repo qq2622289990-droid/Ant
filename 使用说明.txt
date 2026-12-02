@@ -1,0 +1,18 @@
+﻿Antigravity 代理启动器 · Windows 与 macOS
+
+先安装 Antigravity，再开启 Clash 或其他本地 HTTP / Mixed 代理。保存工作并完全退出 Antigravity。关闭代理客户端的 TUN（虚拟网卡），保持代理客户端运行，然后从以下对应入口打开 Antigravity，发一条 AI 消息确认连接。
+
+Windows x64
+解压后双击 Windows 文件夹里的 Antigravity Proxy.exe。要创建带原版图标的桌面快捷方式，把 EXE 放到固定位置，再右键选择“显示更多选项”→“发送到”→“桌面快捷方式”。
+
+macOS · Apple 芯片和 Intel
+在 Mac 的访达里直接解压原始 ZIP，将 macOS 文件夹中的 Antigravity Proxy.app 拖到“应用程序”，再双击。按住 Option 和 Command 将这个启动器从“应用程序”拖到桌面，即可创建带同一图标的替身，也可以直接拖到程序坞。
+本包使用本地签名，尚无 Apple 开发者公证。如果首次打开时系统提示无法验证开发者，确认是这个包后，在“系统设置”→“隐私与安全性”中为此应用选择“仍要打开”。
+
+端口
+启动器优先读取已启用的本机系统 HTTP 代理，然后尝试本机的 7897 和 7890。如果要固定其他端口，新建下列文本文件及其所在文件夹，只写端口号，例如 8118。端口以代理客户端显示的 HTTP 或 Mixed 端口为准。
+Windows    %APPDATA%\Antigravity Proxy\proxy-port.txt
+macOS      ~/Library/Application Support/Antigravity Proxy/proxy-port.txt
+删除此文本文件即可恢复自动选择。
+
+图标来自已安装的 Antigravity 2.36.0。启动器沿用了 mujian0086/antigravity-proxy-launcher 指定 Electron 代理和子进程环境的方式。Antigravity 产品名称和图形标识归其权利人所有。
